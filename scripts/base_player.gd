@@ -4,6 +4,7 @@ class_name base_player
 var player_name: String
 var height: float
 var age: int
+var weight: float
 var distance_from_plate: float
 
 
@@ -72,7 +73,14 @@ var Sprint_speed: float
 #how long it takes to hit top speed. Average is 3. In seconds
 var acceleration_time: float
 
+var steps_per_minute: float
+var force_applied_to_ground: float
+var contact_length: float
+
 #Functions:
+func get_acceleration():
+	(steps_per_minute * force_applied_to_ground) / (contact_length * weight)
+
 func getBat():
 	var bat = null
 	for i in get_children().size():
