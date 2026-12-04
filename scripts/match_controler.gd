@@ -16,7 +16,7 @@ func _ready() -> void:
 func playDaGame():
 	var target = Pitch()
 	Bat(target)
-	
+	print("acceleration time! ",team_2.getCurrentBatter().get_acceleration())
 
 func Pitch():
 	thrown_pitch = select_pitch()
