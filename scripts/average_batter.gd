@@ -5,6 +5,7 @@ extends base_player
 func _init() -> void:
 	player_name = "Guy"
 	height = 70
+	weight = 63.5029
 	age = 28
 	
 	swing_length = 7.3
@@ -16,4 +17,5 @@ func _init() -> void:
 	distance_from_plate = 7.0
 	
 	Sprint_speed = 27
-	acceleration_time = 3
+	steps_per_minute = 220
+	contact_time = 0.17

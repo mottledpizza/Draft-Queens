@@ -4,6 +4,7 @@ class_name base_player
 var player_name: String
 var height: float
 var age: int
+#in kg
 var weight: float
 var distance_from_plate: float
 
@@ -70,16 +71,14 @@ var tilt: float
 #Fielding Stats
 #measured in feet per second. Average is 27
 var Sprint_speed: float
-#how long it takes to hit top speed. Average is 3. In seconds
-var acceleration_time: float
-
+#professional sprinters are at 215+ max of 300 for normal sprinters
 var steps_per_minute: float
-var force_applied_to_ground: float
-var contact_length: float
+# 0.15-0.20 seconds on average for what we're going for
+var contact_time: float
 
 #Functions:
 func get_acceleration():
-	(steps_per_minute * force_applied_to_ground) / (contact_length * weight)
+	return ((steps_per_minute/60) * ((weight * 9.80665)*2.5)) / ((contact_time * (Sprint_speed/3.281)) * (weight* 9.80665))
 
 func getBat():
 	var bat = null
