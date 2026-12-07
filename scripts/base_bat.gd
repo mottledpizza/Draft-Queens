@@ -12,3 +12,6 @@ var bat_length: int
 var bat_diameter: float
 # in inches, is the center of the zone of the bat, subtracted from the tip of the bat
 var sweet_spot: float 
+
+func _init() -> void:
+	pass

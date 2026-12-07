@@ -56,6 +56,7 @@ var perfered_pitches = {
 }
 
 #Batting stats
+var bat =  null
 #player stats
 #in feet, average of 7.3, goes from 4 to 10
 var swing_length: float
@@ -64,7 +65,7 @@ var bat_speed: float
 #in milliseconds 
 var reaction_speed: int 
 #a percentage, can go over 100, increases the chance to predict what ball is being thrown
-var batting_compitence: float
+var batting_competence: float
 #average angle at which the batter swings the bat
 var tilt: float
 
@@ -81,10 +82,6 @@ func get_acceleration():
 	return ((steps_per_minute/60) * ((weight * 9.80665)*2.5)) / ((contact_time * (Sprint_speed/3.281)) * (weight* 9.80665))
 
 func getBat():
-	var bat = null
-	for i in get_children().size():
-		if get_child(i).get_script().get_base_script().get_global_name() == "base_bat":
-			bat = get_child(i)
 	if bat == null:
 		print("Error: No Bat Found")
 		return null

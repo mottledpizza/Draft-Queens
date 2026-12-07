@@ -214,7 +214,7 @@ func predictPitch(can_react: bool ):
 	if !can_react: 
 		predicted_pitch = select_pitch()
 	else:
-		predicted_pitch = select_pitch(thrown_pitch, team_2.getCurrentBatter().batting_compitence)
+		predicted_pitch = select_pitch(thrown_pitch, team_2.getCurrentBatter().batting_competence)
 	return predicted_pitch
 
 

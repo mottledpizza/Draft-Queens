@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d01e5omumnn4f"]
+
+[node name="Accuracy" type="Label" unique_id=1809142566]
+offset_left = 19.0
+offset_top = 42.0
+offset_right = 59.0
+offset_bottom = 65.0
+text = "Accuracy"
+
+[node name="HSlider" type="HSlider" parent="." unique_id=1694032415]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
