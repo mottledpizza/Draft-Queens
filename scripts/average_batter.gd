@@ -16,6 +16,6 @@ func _init() -> void:
 	
 	distance_from_plate = 7.0
 	
-	Sprint_speed = 27
+	Sprint_speed = 26
 	steps_per_minute = 220
 	contact_time = 0.17

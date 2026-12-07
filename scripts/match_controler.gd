@@ -17,6 +17,7 @@ func playDaGame():
 	var target = Pitch()
 	Bat(target)
 	print("acceleration time! ",team_2.getCurrentBatter().get_acceleration())
+	steal_base()
 
 func Pitch():
 	thrown_pitch = select_pitch()
@@ -321,3 +322,22 @@ func doesBallHitBat(points_in: PackedVector2Array, target: Vector2):
 	else:
 		print("STRIKE")
 	return Geometry2D.is_point_in_polygon(target,points_in)
+
+func steal_base(lead: float = 0.0):
+	
+	var time: float
+	#can be used later for smal variences of sliding
+	var top_speed = (team_2.getCurrentBatter().Sprint_speed * 0.3048)
+	var coefficient_of_friction = 0.2
+	var deceleration = (top_speed**2.0)/(2.0 *  9.81 * coefficient_of_friction) 
+	
+	deceleration = (0.0 - top_speed**2.0) / (deceleration * 2)
+	deceleration = abs(deceleration)
+	print(deceleration)
+	var a = (top_speed/(2 * team_2.getCurrentBatter().get_acceleration()))
+	var b = (((Baseball.DIAMOND_DISTANCE - lead) * 0.0254) / top_speed)
+	var c = ((top_speed - (top_speed - (deceleration * rng.randf_range(0.5, 0.7) )))**2) / (2 * top_speed * deceleration)
+	time = a + b + c
+	print("final sprint time is: ", time)
+	
+	

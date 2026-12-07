@@ -5,6 +5,7 @@ const Strike_zone_height_percent = .295
 #measured in inches
 const FROM_PITCHER_T_BATTER = 766
 const PITCHER_MOUNT_HEIGHT = 10
+const DIAMOND_DISTANCE = 1080
 
 #regulation baseballs below! 
 #in inches

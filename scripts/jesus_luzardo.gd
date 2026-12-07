@@ -17,7 +17,7 @@ func _init() -> void:
 	pitching_speeds["Change Up"] = 86.3
 	pitching_speeds["Sinker"] = 96.0
 	
-	perfered_pitches["Sweeper"] = 37
-	perfered_pitches["4-Seamer"] = 25
-	perfered_pitches["Change Up"] = 20
-	perfered_pitches["Sinker"] = 18
+	perfered_pitches["Sweeper"] = 37.0
+	perfered_pitches["4-Seamer"] = 25.0
+	perfered_pitches["Change Up"] = 20.0
+	perfered_pitches["Sinker"] = 18.0
