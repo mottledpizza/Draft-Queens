@@ -79,6 +79,7 @@ var contact_time: float
 
 #Functions:
 func get_acceleration():
+	#returns meters per second
 	return ((steps_per_minute/60) * ((weight * 9.80665)*2.5)) / ((contact_time * (Sprint_speed/3.281)) * (weight* 9.80665))
 
 func getBat():
