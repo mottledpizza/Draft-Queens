@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://x8ptloi806bf"]
+
+[ext_resource type="Script" uid="uid://dwf3j76o4hnt2" path="res://scripts/debug.gd" id="1_8r53i"]
+[ext_resource type="PackedScene" uid="uid://j0qk282owgqk" path="res://Match.tscn" id="2_kypdp"]
+
+[node name="Control" type="Control" unique_id=859917774]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8r53i")
+game_scene = ExtResource("2_kypdp")
+
+[node name="StartButton" type="Button" parent="." unique_id=761502815]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -95.5
+offset_top = -17.0
+offset_right = 95.5
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "start"
+
+[node name="SimulateButton" type="Button" parent="." unique_id=1272469977]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -95.5
+offset_top = -17.0
+offset_right = 95.5
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "simulate"
+
+[node name="ResetButton" type="Button" parent="." unique_id=289085952]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -95.5
+offset_top = 32.0
+offset_right = 95.5
+offset_bottom = 66.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "reset"
+
+[node name="AmountInput" type="SpinBox" parent="." unique_id=387538556]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -43.25
+offset_top = -117.0
+offset_right = 43.25
+offset_bottom = -86.0
+grow_horizontal = 2
+grow_vertical = 2
+min_value = 1.0
+value = 1.0
+rounded = true
+
+[node name="Label" type="Label" parent="AmountInput" unique_id=1781551285]
+layout_mode = 0
+offset_left = -123.0
+offset_top = 6.0
+offset_right = -15.0
+offset_bottom = 29.0
+text = "game amount"
+
+[node name="ResultsLabel" type="RichTextLabel" parent="." unique_id=1128194229]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -261.0
+offset_top = -242.0
+offset_right = 261.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="AverageLabel" type="Label" parent="." unique_id=2027871988]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -399.0
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 0
+grow_vertical = 2
+horizontal_alignment = 2
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="SimulateButton" to="." method="_on_simulate_button_pressed"]
+[connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]
