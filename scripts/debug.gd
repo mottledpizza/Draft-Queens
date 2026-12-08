@@ -1,9 +1,6 @@
 extends Control
 
-# Lavender's TODO:
-# make numbers adjustable before starting the games / at bats on the menu
-# also add info related to hitting (requires editing the match_controler.gd script)
-# probably at the very least average hit speed + hits vs strikes (vs balls but those dont exist)
+# might add hitting info later
 
 @export var game_scene: PackedScene
 var games: Array[Node]
@@ -49,4 +46,6 @@ func _on_reset_button_pressed() -> void:
 	$StartButton.show()
 	$ResultsLabel.text = ""
 	$AverageLabel.text = ""
+	for game in games:
+		game.queue_free()
 	games.clear()
