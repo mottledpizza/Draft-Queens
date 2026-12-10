@@ -1,0 +1,459 @@
+[gd_scene format=3 uid="uid://j0qk282owgqk"]
+
+[ext_resource type="Script" uid="uid://c16y7vjho8vfb" path="res://scripts/Simulation Scripts/Managerial Staff/match_controler.gd" id="1_0kpuf"]
+[ext_resource type="Script" uid="uid://c0vvnc4b0q5qv" path="res://SQLController.gd" id="1_a1ov8"]
+[ext_resource type="Script" uid="uid://0vbxsligdpkh" path="res://scripts/Simulation Scripts/jesus_luzardo.gd" id="2_rb14p"]
+[ext_resource type="Script" uid="uid://cehsbc3yhha6b" path="res://scripts/Simulation Scripts/team_1.gd" id="3_e07m0"]
+[ext_resource type="Script" uid="uid://dgqe64kiwiyr7" path="res://scripts/Simulation Scripts/Managerial Staff/piching_manager.gd" id="3_ph5s1"]
+[ext_resource type="Script" uid="uid://bpuk7pbct1vsl" path="res://scripts/Simulation Scripts/average_batter.gd" id="3_pq8d4"]
+[ext_resource type="Script" uid="uid://bhwi0y2snfejj" path="res://scripts/Simulation Scripts/Managerial Staff/batting_manager.gd" id="4_3u3i7"]
+[ext_resource type="Script" uid="uid://cqbgavspxxqeh" path="res://scripts/Simulation Scripts/Managerial Staff/fielding_manager.gd" id="5_h8hc7"]
+[ext_resource type="Script" uid="uid://cly5j36igwwv6" path="res://scripts/Simulation Scripts/team_2.gd" id="5_mx5c3"]
+[ext_resource type="Script" uid="uid://dlvw7qsr12myo" path="res://scripts/Simulation Scripts/sample_bat.gd" id="5_ru5bp"]
+[ext_resource type="Script" uid="uid://d2pibukarx7g7" path="res://scripts/Simulation Scripts/Managerial Staff/running_manager.gd" id="6_ck5pg"]
+[ext_resource type="Script" uid="uid://c748yvtdurj1b" path="res://scripts/Simulation Scripts/button.gd" id="6_n7dpw"]
+[ext_resource type="Script" uid="uid://c01hwn8bb8yif" path="res://scripts/Simulation Scripts/Managerial Staff/statium_manager.gd" id="7_qness"]
+[ext_resource type="Script" uid="uid://dx34od3pn8wq4" path="res://scripts/Simulation Scripts/Managerial Staff/player_manager.gd" id="8_1ilqr"]
+
+[node name="Control" type="Control" unique_id=73089869]
+z_index = -2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a1ov8")
+
+[node name="BG" type="ColorRect" parent="." unique_id=724348981]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.33, 0.3525, 0.6, 1)
+
+[node name="output container" type="MarginContainer" parent="." unique_id=2002445591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="Announcer" type="Label" parent="output container" unique_id=1348272730]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+text = "WEEEE WOO"
+
+[node name="Match Controler" type="Control" parent="output container" unique_id=1886947151 node_paths=PackedStringArray("pitching_manager", "player_manager", "batting_manager", "running_manager")]
+layout_mode = 2
+script = ExtResource("1_0kpuf")
+pitching_manager = NodePath("Piching Manager")
+player_manager = NodePath("Player Manager")
+batting_manager = NodePath("Batting Manager")
+running_manager = NodePath("Running Manager")
+
+[node name="Piching Manager" type="Control" parent="output container/Match Controler" unique_id=2107733444 node_paths=PackedStringArray("controller")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_ph5s1")
+controller = NodePath("..")
+
+[node name="Batting Manager" type="Control" parent="output container/Match Controler" unique_id=773746243 node_paths=PackedStringArray("controller")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_3u3i7")
+controller = NodePath("..")
+
+[node name="Fielding Manager" type="Control" parent="output container/Match Controler" unique_id=1830258253]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_h8hc7")
+
+[node name="Running Manager" type="Control" parent="output container/Match Controler" unique_id=1798300 node_paths=PackedStringArray("controller")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_ck5pg")
+controller = NodePath("..")
+
+[node name="Statium Manager" type="Control" parent="output container/Match Controler" unique_id=2058488415]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("7_qness")
+
+[node name="Player Manager" type="Control" parent="output container/Match Controler" unique_id=937678497 node_paths=PackedStringArray("team_1", "team_2")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_1ilqr")
+team_1 = NodePath("Team 1")
+team_2 = NodePath("Team 2")
+
+[node name="Team 1" type="Control" parent="output container/Match Controler/Player Manager" unique_id=1886452368 node_paths=PackedStringArray("pitcher")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_e07m0")
+pitcher = NodePath("Jesus Luzardo")
+
+[node name="Jesus Luzardo" type="Control" parent="output container/Match Controler/Player Manager/Team 1" unique_id=1927206155]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_rb14p")
+
+[node name="Player Name" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=43511432]
+layout_mode = 0
+offset_left = 63.0
+offset_right = 248.0
+offset_bottom = 23.0
+text = "Jesus Luzardo - Pitcher"
+
+[node name="Accuracy" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=424465808]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 42.0
+offset_right = 59.0
+offset_bottom = 65.0
+text = "Accuracy"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Accuracy" unique_id=340085156]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+value = 30.0
+
+[node name="Pitching Sauce" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=1152787775]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 97.0
+offset_right = 89.0
+offset_bottom = 120.0
+text = "Pitching Sauce"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Sauce" unique_id=1602386570]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+max_value = 150.0
+
+[node name="Pitching Speed - Sweeper" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=1335032317]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 156.0
+offset_right = 213.0
+offset_bottom = 179.0
+text = "Pitching Speed - Sweeper"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sweeper" unique_id=58215398]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 30.0
+max_value = 150.0
+value = 30.0
+
+[node name="Pitching Speed - Sinker" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=410142385]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 211.0
+offset_right = 195.0
+offset_bottom = 234.0
+text = "Pitching Speed - Sinker"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sinker" unique_id=1439367551]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 30.0
+max_value = 150.0
+value = 30.0
+
+[node name="Pitching Speed - 4-Seamer" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=1702302620]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 267.0
+offset_right = 220.0
+offset_bottom = 290.0
+text = "Pitching Speed - 4-Seamer"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - 4-Seamer" unique_id=1184919061]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 30.0
+max_value = 150.0
+value = 30.0
+
+[node name="Pitching Speed - Change Up" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=1604816752]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 323.0
+offset_right = 230.0
+offset_bottom = 346.0
+text = "Pitching Speed - Change Up"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Change Up" unique_id=106309425]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 30.0
+max_value = 150.0
+value = 30.0
+
+[node name="Pitch Type" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=531207684]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 381.0
+offset_right = 102.0
+offset_bottom = 404.0
+text = "Pitch Type"
+
+[node name="OptionButton" type="OptionButton" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitch Type" unique_id=1838219337]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 35.0
+offset_right = 278.0
+offset_bottom = 69.0
+selected = 0
+item_count = 6
+popup/item_0/text = "Random"
+popup/item_0/id = 0
+popup/item_1/text = "Sweeper"
+popup/item_1/id = 1
+popup/item_2/text = "Sinker"
+popup/item_2/id = 2
+popup/item_3/text = "4-Seamer"
+popup/item_3/id = 3
+popup/item_4/text = "Change Up"
+popup/item_4/id = 4
+popup/item_5/text = "ULTIMATE PITCH (Secret)"
+popup/item_5/id = 5
+popup/item_5/disabled = true
+
+[node name="Height" type="Label" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" unique_id=325314025]
+layout_mode = 0
+offset_left = -82.0
+offset_top = 21.0
+offset_right = -2.0
+offset_bottom = 44.0
+text = "Height"
+
+[node name="VSlider" type="VSlider" parent="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Height" unique_id=1623930836]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 34.0
+offset_right = 68.0
+offset_bottom = 478.0
+max_value = 111.0
+
+[node name="Team 2" type="Control" parent="output container/Match Controler/Player Manager" unique_id=36496059 node_paths=PackedStringArray("batting_order")]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_mx5c3")
+batting_order = NodePath("Eight Ten")
+
+[node name="Eight Ten" type="Control" parent="output container/Match Controler/Player Manager/Team 2" unique_id=46130476]
+anchors_preset = 0
+offset_left = 629.0
+offset_right = 669.0
+offset_bottom = 40.0
+script = ExtResource("3_pq8d4")
+
+[node name="sample_bat" type="Control" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=852749671]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_ru5bp")
+
+[node name="Player Name" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=287757481]
+layout_mode = 0
+offset_left = 63.0
+offset_right = 248.0
+offset_bottom = 23.0
+text = "Eight Ten - Batter"
+
+[node name="Height" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=1419087381]
+layout_mode = 0
+offset_left = -82.0
+offset_top = 21.0
+offset_right = -2.0
+offset_bottom = 44.0
+text = "Height"
+
+[node name="VSlider" type="VSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Height" unique_id=28973133]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 34.0
+offset_right = 68.0
+offset_bottom = 478.0
+max_value = 111.0
+
+[node name="Swing Length" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=1955752422]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 42.0
+offset_right = 59.0
+offset_bottom = 65.0
+text = "Swing Length"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Swing Length" unique_id=1184978336]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 10.0
+max_value = 80.0
+value = 30.0
+
+[node name="Bat Speed" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=46814525]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 97.0
+offset_right = 89.0
+offset_bottom = 120.0
+text = "Bat Speed"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Bat Speed" unique_id=1243988459]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 30.0
+max_value = 150.0
+value = 30.0
+
+[node name="Reaction Speed" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=1813396813]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 156.0
+offset_right = 213.0
+offset_bottom = 179.0
+text = "Reaction Speed"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Reaction Speed" unique_id=531216272]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 50.0
+max_value = 1000.0
+value = 50.0
+
+[node name="Batting Competence" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=364010768]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 211.0
+offset_right = 195.0
+offset_bottom = 234.0
+text = "Batting Competence"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Batting Competence" unique_id=250860775]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+max_value = 150.0
+value = 30.0
+
+[node name="Tilt" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=652467744]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 267.0
+offset_right = 220.0
+offset_bottom = 290.0
+text = "Tilt"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Tilt" unique_id=36207716]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = -100.0
+value = 4.0
+
+[node name="Distance From Plate" type="Label" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten" unique_id=392036210]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 323.0
+offset_right = 230.0
+offset_bottom = 346.0
+text = "Distance From Plate"
+
+[node name="HSlider" type="HSlider" parent="output container/Match Controler/Player Manager/Team 2/Eight Ten/Distance From Plate" unique_id=1930562546]
+layout_mode = 0
+offset_top = 26.0
+offset_right = 277.0
+offset_bottom = 54.0
+min_value = 2.0
+max_value = 22.0
+value = 22.0
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1655857132]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 422.0
+offset_right = -517.0
+offset_bottom = -536.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 20
+
+[node name="Button" type="Button" parent="MarginContainer" unique_id=1308758761]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "AGAIN!"
+script = ExtResource("6_n7dpw")
+
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Accuracy/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_accuracy_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Accuracy/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_accuracy_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Sauce/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_sauce_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Sauce/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_sauce_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sweeper/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Sweeper_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sweeper/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Sweeper_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sinker/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Sinker_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Sinker/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Sinker_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - 4-Seamer/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_4_Seamer_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - 4-Seamer/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_4_Seamer_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Change Up/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Change_Up_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitching Speed - Change Up/HSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_speed_Change_Up_slider_value_changed"]
+[connection signal="item_selected" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Pitch Type/OptionButton" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_option_button_item_selected"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Height/VSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_height_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo/Height/VSlider" to="output container/Match Controler/Player Manager/Team 1/Jesus Luzardo" method="_on_height_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Height/VSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_height_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Height/VSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_height_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Swing Length/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Swing_Length_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Swing Length/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Swing_Length_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Bat Speed/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Bat_Speed_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Bat Speed/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Bat_Speed_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Reaction Speed/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Reaction_Speed_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Reaction Speed/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Reaction_Speed_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Batting Competence/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Batting_Competence_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Batting Competence/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Batting_Competence_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Tilt/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Tilt_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Tilt/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Tilt_slider_value_changed"]
+[connection signal="ready" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Distance From Plate/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Distance_From_Plate_slider_ready"]
+[connection signal="value_changed" from="output container/Match Controler/Player Manager/Team 2/Eight Ten/Distance From Plate/HSlider" to="output container/Match Controler/Player Manager/Team 2/Eight Ten" method="_on_Distance_From_Plate_value_changed"]
+[connection signal="button_down" from="MarginContainer/Button" to="MarginContainer/Button" method="_on_button_down"]

@@ -1,6 +1,6 @@
 extends base_player
 
-const BAT_SCRIPT = preload("res://scripts/sample_bat.gd")
+const BAT_SCRIPT = preload("res://scripts/Simulation Scripts/base_bat.gd")
 
 # Called when the node enters the scene tree for the first time.
 func _init() -> void:

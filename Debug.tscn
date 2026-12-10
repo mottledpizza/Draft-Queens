@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://x8ptloi806bf"]
 
-[ext_resource type="Script" uid="uid://dwf3j76o4hnt2" path="res://scripts/debug.gd" id="1_8r53i"]
+[ext_resource type="Script" uid="uid://dwf3j76o4hnt2" path="res://scripts/Simulation Scripts/debug.gd" id="1_8r53i"]
 [ext_resource type="PackedScene" uid="uid://j0qk282owgqk" path="res://Match.tscn" id="2_kypdp"]
 
 [node name="Control" type="Control" unique_id=859917774]
