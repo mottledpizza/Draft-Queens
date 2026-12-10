@@ -29,7 +29,7 @@ func Pitch(strike_zone: Vector3):
 	target.x = rng.randf_range(-(strike_zone.x/2) + 2,(strike_zone.x/2) + 2)
 	target.y = rng.randf_range(-(strike_zone.y/2) + 2,(strike_zone.y/2) + 2)
 	
-	var gravity = physics.calc_grav(thrown_pitch, pitcher.pitching_speeds[thrown_pitch])
+	var gravity = physics.calc_grav(thrown_pitch, pitcher.pitching_speeds[thrown_pitch] * 17.6, Baseball.FROM_PITCHER_T_BATTER)
 	var projected_target = target + gravity - get_pitch_spin(thrown_pitch,pitcher.pitching_sauce)
 	ball_target = projected_target
 	projected_target = throw(projected_target, thrown_pitch)
@@ -69,7 +69,7 @@ func throw(target: Vector2,thrown_pitch: String):
 	target.x = target.x + rng.randf_range(-(abs(target.x * accuracy) + (pitch_speed - 60)/10),abs(target.x * accuracy) + (pitch_speed - 60)/10)
 	target.y = target.y + rng.randf_range(-(abs(target.y * accuracy) + (pitch_speed - 60)/10),abs(target.y * accuracy) + (pitch_speed - 60)/10)
 	
-	target = target + get_pitch_spin(thrown_pitch, rng.randfn(pitcher.pitching_sauce)) - physics.calc_grav(thrown_pitch,pitch_speed)
+	target = target + get_pitch_spin(thrown_pitch, rng.randfn(pitcher.pitching_sauce)) - physics.calc_grav(thrown_pitch,inches_per_sec, Baseball.FROM_PITCHER_T_BATTER)
 	return target
 
 func getPitchSpeed():

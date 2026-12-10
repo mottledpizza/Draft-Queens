@@ -25,7 +25,8 @@ func Bat(target: Vector2) -> void:
 	#i/s -> i/ms
 	#planning to expand this later
 	var bat_speed = Batter.bat_speed
-	var time_to_react = 766 / ((pitch_speed * 17.6)/1000)
+	#17.6 is conversion from m/h to i/s
+	var time_to_react = Baseball.FROM_PITCHER_T_BATTER / ((pitch_speed * 17.6)/1000)
 	time_to_react = time_to_react - ((Batter.swing_length * 12) / (( bat_speed * 17.6)/1000)) - 125
 	var can_react = false
 	if time_to_react > Batter.reaction_speed:
@@ -33,7 +34,7 @@ func Bat(target: Vector2) -> void:
 	var guessed_pitch = predictPitch(can_react)
 	if LogConfig.bat_config == true:
 		print(guessed_pitch)
-	swingBat(guessed_pitch, 766 / ((pitch_speed * 17.6)/1000), target, pitch_speed, bat_speed)
+	swingBat(guessed_pitch, Baseball.FROM_PITCHER_T_BATTER / ((pitch_speed * 17.6)/1000), target, pitch_speed, bat_speed)
 
 
 func predictPitch(can_react: bool ):
@@ -46,11 +47,11 @@ func predictPitch(can_react: bool ):
 
 func swingBat(guessed_pitch: String, ball_time: float,ball_strike_point, pitch_speed: float, bat_speed: float):
 	var target = Vector2.ZERO
-	target = pitching_manager.getBallTarget() + pitching_manager.get_pitch_spin(guessed_pitch, Pitcher.pitching_sauce) - physics.calc_grav(guessed_pitch,pitch_speed)
+	target = pitching_manager.getBallTarget() + pitching_manager.get_pitch_spin(guessed_pitch, Pitcher.pitching_sauce) - physics.calc_grav(guessed_pitch,pitch_speed * 17.6, Baseball.FROM_PITCHER_T_BATTER)
 	if LogConfig.bat_config == true:
 		print("I'm Gonna Hit Here! ", target)
 	var predicted_time_to_hit = snapped(rng.randfn(Pitcher.pitching_speeds[guessed_pitch], 2.0), 0.01)
-	predicted_time_to_hit = 766 / ((predicted_time_to_hit * 17.6)/1000)
+	predicted_time_to_hit = Baseball.FROM_PITCHER_T_BATTER / ((predicted_time_to_hit * 17.6)/1000)
 	if LogConfig.bat_config == true:
 		print("time to hit: ",predicted_time_to_hit)
 		print("ball time: ", ball_time)
