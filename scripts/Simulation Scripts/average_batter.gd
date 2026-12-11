@@ -13,6 +13,15 @@ func _init() -> void:
 	bat_node.set_script(BAT_SCRIPT)
 	add_child(bat_node)
 	bat = bat_node
+	#WARNING BAT NODE IS BLANK!
+	bat.bat_material = "Maple"
+	bat.bat_weight = 73
+	bat.bat_length = 32
+	bat.bat_diameter = 2.61
+	bat.sweet_spot = 6.0
+	
+	
+	
 	
 	swing_length = 7.3
 	bat_speed = 76.3

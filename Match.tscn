@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://c0vvnc4b0q5qv" path="res://SQLController.gd" id="1_a1ov8"]
 [ext_resource type="Script" uid="uid://0vbxsligdpkh" path="res://scripts/Simulation Scripts/jesus_luzardo.gd" id="2_rb14p"]
 [ext_resource type="Script" uid="uid://cehsbc3yhha6b" path="res://scripts/Simulation Scripts/team_1.gd" id="3_e07m0"]
-[ext_resource type="Script" uid="uid://dgqe64kiwiyr7" path="res://scripts/Simulation Scripts/Managerial Staff/piching_manager.gd" id="3_ph5s1"]
+[ext_resource type="Script" uid="uid://dgqe64kiwiyr7" path="res://scripts/Simulation Scripts/Managerial Staff/pitching_manager.gd" id="3_ph5s1"]
 [ext_resource type="Script" uid="uid://bpuk7pbct1vsl" path="res://scripts/Simulation Scripts/average_batter.gd" id="3_pq8d4"]
 [ext_resource type="Script" uid="uid://bhwi0y2snfejj" path="res://scripts/Simulation Scripts/Managerial Staff/batting_manager.gd" id="4_3u3i7"]
 [ext_resource type="Script" uid="uid://dke3xy1ll685u" path="res://batting_physics.gd" id="5_ck5pg"]
@@ -13,7 +13,7 @@
 [ext_resource type="Script" uid="uid://dlvw7qsr12myo" path="res://scripts/Simulation Scripts/sample_bat.gd" id="5_ru5bp"]
 [ext_resource type="Script" uid="uid://d2pibukarx7g7" path="res://scripts/Simulation Scripts/Managerial Staff/running_manager.gd" id="6_ck5pg"]
 [ext_resource type="Script" uid="uid://c748yvtdurj1b" path="res://scripts/Simulation Scripts/button.gd" id="6_n7dpw"]
-[ext_resource type="Script" uid="uid://c01hwn8bb8yif" path="res://scripts/Simulation Scripts/Managerial Staff/statium_manager.gd" id="7_qness"]
+[ext_resource type="Script" uid="uid://c01hwn8bb8yif" path="res://scripts/Simulation Scripts/Managerial Staff/stadium_manager.gd" id="7_qness"]
 [ext_resource type="Script" uid="uid://dx34od3pn8wq4" path="res://scripts/Simulation Scripts/Managerial Staff/player_manager.gd" id="8_1ilqr"]
 [ext_resource type="Script" uid="uid://ddmkirfynyg7i" path="res://physics.gd" id="8_3u3i7"]
 
@@ -56,15 +56,15 @@ text = "WEEEE WOO"
 [node name="Match Controler" type="Control" parent="output container" unique_id=1886947151 node_paths=PackedStringArray("pitching_manager", "player_manager", "batting_manager", "running_manager", "field_manager", "statium_manager", "physics")]
 layout_mode = 2
 script = ExtResource("1_0kpuf")
-pitching_manager = NodePath("Piching Manager")
+pitching_manager = NodePath("Pitching Manager")
 player_manager = NodePath("Player Manager")
 batting_manager = NodePath("Batting Manager")
 running_manager = NodePath("Running Manager")
 field_manager = NodePath("Fielding Manager")
-statium_manager = NodePath("Statium Manager")
+statium_manager = NodePath("Stadium Manager")
 physics = NodePath("Physics")
 
-[node name="Piching Manager" type="Control" parent="output container/Match Controler" unique_id=2107733444 node_paths=PackedStringArray("controller")]
+[node name="Pitching Manager" type="Control" parent="output container/Match Controler" unique_id=2107733444 node_paths=PackedStringArray("controller")]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -98,7 +98,7 @@ offset_bottom = 40.0
 script = ExtResource("6_ck5pg")
 controller = NodePath("..")
 
-[node name="Statium Manager" type="Control" parent="output container/Match Controler" unique_id=2058488415]
+[node name="Stadium Manager" type="Control" parent="output container/Match Controler" unique_id=2058488415]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0

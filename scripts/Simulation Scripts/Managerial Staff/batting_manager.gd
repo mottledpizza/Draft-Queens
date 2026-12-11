@@ -47,6 +47,7 @@ func predictPitch(can_react: bool ):
 
 func swingBat(guessed_pitch: String, ball_time: float,ball_strike_point, pitch_speed: float, bat_speed: float):
 	var target = Vector2.ZERO
+	
 	target = pitching_manager.getBallTarget() + pitching_manager.get_pitch_spin(guessed_pitch, Pitcher.pitching_sauce) - physics.calc_grav(guessed_pitch,pitch_speed * 17.6, Baseball.FROM_PITCHER_T_BATTER)
 	if LogConfig.bat_config == true:
 		print("I'm Gonna Hit Here! ", target)
@@ -79,9 +80,10 @@ func swingBat(guessed_pitch: String, ball_time: float,ball_strike_point, pitch_s
 			print("Perfect!")
 	if doesBallHitBat(batPoints, ball_strike_point):
 		#WARNING got a random error here!!! no idea why needs checking
-		bat_physics.calcBatPhysics(angles[0],angles[1],angles[2],ball_strike_point.y,target.y,Baseball.BALL_DIAMETER,Batter.getBat().bat_diameter,
+		var ball_final_velocity = bat_physics.calcBatPhysics(angles[0],angles[1],angles[2],ball_strike_point.y,target.y,Baseball.BALL_DIAMETER,Batter.getBat().bat_diameter,
 		Baseball.BALL_WEIGHT,Batter.getBat().bat_weight, pitch_speed, bat_speed, Batter.getBat().bat_length,
 		(batPoints[2] + batPoints[3])/2, (batPoints[0] + batPoints[1])/2, Batter.getBat().sweet_spot,ball_strike_point.x)
+		
 
 
 #gets the bat X angle
@@ -109,6 +111,7 @@ func batRot(time_to_hit: float, offset: float, target: Vector2):
 func createBatPoints(target: Vector2):
 	var bat: base_bat
 	bat = Batter.getBat()
+	print("BAT DOES IT EXIST????: ", bat.bat_length)
 	var height = bat.bat_diameter / 2
 	var length = bat.bat_length
 	var origin = target
@@ -120,7 +123,7 @@ func createBatPoints(target: Vector2):
 	vec2 = origin
 	vec2.x += bat.sweet_spot
 	vec2.y -= height
-	vec2 += Vector2(baseball_radius,-baseball_radius)
+	vec2 += Vector2(baseball_radius,- baseball_radius)
 	bat_points.append(vec2)
 	vec2 = origin
 	vec2.x += bat.sweet_spot
