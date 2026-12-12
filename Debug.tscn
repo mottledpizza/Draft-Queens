@@ -12,6 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_8r53i")
 game_scene = ExtResource("2_kypdp")
+sim_speed_update_interval = 0.25
 
 [node name="StartButton" type="Button" parent="." unique_id=761502815]
 layout_mode = 1
@@ -28,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "start"
 
-[node name="SimulateButton" type="Button" parent="." unique_id=1272469977]
+[node name="ResetButton" type="Button" parent="." unique_id=289085952]
 visible = false
 layout_mode = 1
 anchors_preset = 8
@@ -40,22 +41,6 @@ offset_left = -95.5
 offset_top = -17.0
 offset_right = 95.5
 offset_bottom = 17.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "simulate"
-
-[node name="ResetButton" type="Button" parent="." unique_id=289085952]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -95.5
-offset_top = 32.0
-offset_right = 95.5
-offset_bottom = 66.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "reset"
@@ -112,6 +97,10 @@ grow_horizontal = 0
 grow_vertical = 2
 horizontal_alignment = 2
 
+[node name="SpeedLabel" type="Label" parent="." unique_id=496614181]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 26.0
+
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
-[connection signal="pressed" from="SimulateButton" to="." method="_on_simulate_button_pressed"]
 [connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]
