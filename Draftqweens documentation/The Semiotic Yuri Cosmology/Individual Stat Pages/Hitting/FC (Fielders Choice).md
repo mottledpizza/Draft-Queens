@@ -1,0 +1,2 @@
+- A fielders choice is when an infielder attempts to make a play at a base other than first. I.E. if a runner is on first, getting the force out at second base instead of getting the batter out at first is a fielders choice.
+- If the play is not successful it is still ruled a fielders choice unless the official scorer thinks that the batter wouldn't have gotten out at first

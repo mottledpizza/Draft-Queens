@@ -1,0 +1,2 @@
+- A team can decide to not pitch to the opposing batter and put them on base giving them a walk.
+- Still scored as a regular walk, and is still a plate appearance

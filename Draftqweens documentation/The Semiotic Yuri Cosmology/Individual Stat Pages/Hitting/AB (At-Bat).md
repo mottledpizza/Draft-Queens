@@ -1,0 +1,2 @@
+- Plate Appearances minus walks, hit by pitches, sacrifice bunts, sacrifice flies and catcher's interference
+- Used to determine stats like AVG (Batting Average) and SLG (Slugging %)

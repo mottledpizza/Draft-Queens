@@ -1,0 +1,2 @@
+- Number of Home Runs Hit
+- Is also the number of home runs allowed by a pitcher
