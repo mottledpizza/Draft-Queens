@@ -1,0 +1,2 @@
+- OPB + SLG
+- This is a great stat for evaluating hitters as it includes Slugging for power and on base for walks and just being able to get on base
