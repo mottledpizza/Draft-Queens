@@ -33,3 +33,16 @@
 - Exit Velocity: how hard a ball is hit
 - Launch Angle: angle of hit
 
+## Plate Discipline
+- Pitches: same as above
+- Zone %:
+- Zone Swing %:
+- Zone Contact %:
+- Chase %:
+- Chase Contact %:
+- Edge %:
+- 1st Pitch Swing %:
+- Swing %:
+- Whiff %:
+- Meatball %:
+- Meatball Swing %:
