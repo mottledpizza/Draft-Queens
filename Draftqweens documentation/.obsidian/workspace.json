@@ -4,53 +4,123 @@
     "type": "split",
     "children": [
       {
-        "id": "7c3f90c4a61cca25",
+        "id": "eb4306e050ea4644",
         "type": "tabs",
         "children": [
           {
-            "id": "c42e7a1bdb0e83f2",
+            "id": "01ae1395a4a65d6c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pitching.md",
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/RBI (Runs Batted In).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pitching"
+              "title": "RBI (Runs Batted In)"
             }
           },
           {
-            "id": "7d0bfbafbffaa21b",
+            "id": "0d02368af82d7198",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Semiotic Yuri Cosmology/Stats Megalist.md",
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/ROE (Reached on Error).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stats Megalist"
+              "title": "ROE (Reached on Error)"
             }
           },
           {
-            "id": "8ced5c15a30c3a95",
+            "id": "1509b50fa242cc27",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Semiotic Yuri Cosmology/Stat Concepting.md",
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/IBB (Intentional walk).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stat Concepting"
+              "title": "IBB (Intentional walk)"
+            }
+          },
+          {
+            "id": "d011283d43cb1e93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/Avg (Batting Average).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Avg (Batting Average)"
+            }
+          },
+          {
+            "id": "e0487e8de438047d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/OBP (On-Base Percentage).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OBP (On-Base Percentage)"
+            }
+          },
+          {
+            "id": "66bb09caa21407be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/wOBA (weighted on base average).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "wOBA (weighted on base average)"
+            }
+          },
+          {
+            "id": "6afa16a93d66112e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/SB (Stolen Bases).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SB (Stolen Bases)"
+            }
+          },
+          {
+            "id": "3f2e525efac65a85",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/BB (Walk).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BB (Walk)"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -214,18 +284,79 @@
       "bases:Create new base": false
     }
   },
-  "active": "8ced5c15a30c3a95",
+  "floating": {
+    "id": "d175506b867db98e",
+    "type": "floating",
+    "children": [
+      {
+        "id": "9a54258df95c9693",
+        "type": "window",
+        "children": [
+          {
+            "id": "466d415bc8f18a23",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0e827d3ffb0df54a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "The Semiotic Yuri Cosmology/Stats Megalist.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Stats Megalist"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 1278,
+        "y": 0,
+        "width": 1203,
+        "height": 1307,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "0e827d3ffb0df54a",
   "lastOpenFiles": [
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/BB (Walk).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/OPS (On Base + Slugging).md",
     "The Semiotic Yuri Cosmology/Stats Megalist.md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/AB (At-Bat).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/FC (Fielders Choice).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/2B (Double).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/Avg (Batting Average).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/Caught Stealing.md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/H (Hits).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/HR (Home Run).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/IBB (Intentional walk).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/OBP (On-Base Percentage).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/RBI (Runs Batted In).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/PA (Plate Appearances).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/SB (Stolen Bases).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/1B (Single).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/ROE (Reached on Error).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/wOBA (weighted on base average).md",
+    "Appendix with stat definitions.md",
     "The Semiotic Yuri Cosmology/Stat Concepting.md",
-    "Pitching.md",
-    "Untitled",
-    "The Semiotic Yuri Cosmology",
-    "Untitled.canvas",
-    "Match controller process.md",
-    "Draftqueens MAIN DOC.md",
-    "code structure.md",
     "Batting.md",
-    "Appendix with stat definitions.md"
+    "Pitching.md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Untitled 1.md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting/3B (Triple).md",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages/Hitting",
+    "Untitled 1.base",
+    "Untitled.base",
+    "The Semiotic Yuri Cosmology/Individual Stat Pages",
+    "fgh",
+    "code structure.md",
+    "Draftqueens MAIN DOC.md",
+    "The Semiotic Yuri Cosmology",
+    "Untitled.canvas"
   ]
 }

@@ -1,0 +1,2 @@
+- An RBI is given when a batter's plate appearance leads to a run being scored. 
+- An RBI is not given if a run scores because of an error or a ground into double play

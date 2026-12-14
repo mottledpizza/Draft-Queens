@@ -1,0 +1,3 @@
+- When a batter reaches a base because of a defensive error
+- Reaching a base on an error is not a hit but it still counts as an At-Bat
+- Fast players that hit lots of ground balls tend to cause more errors

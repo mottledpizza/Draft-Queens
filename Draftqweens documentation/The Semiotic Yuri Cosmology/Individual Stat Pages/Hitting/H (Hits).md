@@ -1,0 +1,1 @@
+When the batter safely reaches base after hitting the ball, unless an error is called on the play that would have resulted in an out at first base which results in a [[ROE (Reached on Error)]], or if there is a [[FC (Fielders Choice)]]. 

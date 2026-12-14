@@ -1,0 +1,2 @@
+- Every time a batter steps up to the plate
+- Used to determine stats like OBP (On-Base %)

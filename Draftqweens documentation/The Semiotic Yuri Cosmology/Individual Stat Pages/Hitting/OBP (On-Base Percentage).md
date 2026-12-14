@@ -1,0 +1,3 @@
+- (Hits+Walks)/PA
+- This is like avg but also includes walks
+- It's a good skill to be able to get on base, walks are highly valued in modern baseball

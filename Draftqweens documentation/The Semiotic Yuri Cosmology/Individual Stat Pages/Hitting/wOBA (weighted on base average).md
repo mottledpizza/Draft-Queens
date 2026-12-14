@@ -1,0 +1,4 @@
+- weighted formula used to measure a hitter’s overall offensive value with weights that change year to year
+- Its a type of on base percentage but it accounts for the way the player reached base
+- Formula taken from mlb.com
+	- Where "factor" indicates the adjusted run expectancy of a batting event in the context of the season as a whole: (unintentional BB factor x unintentional BB + HBP factor x HBP + 1B factor x 1B + 2B factor x 2B + 3B factor x 3B + HR factor x HR)/(AB + unintentional BB + SF + HBP).
