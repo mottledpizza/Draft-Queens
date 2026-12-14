@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dwf3j76o4hnt2" path="res://scripts/Simulation Scripts/debug.gd" id="1_8r53i"]
 [ext_resource type="PackedScene" uid="uid://j0qk282owgqk" path="res://Match.tscn" id="2_kypdp"]
+[ext_resource type="Script" uid="uid://cys4w43ntmuvs" path="res://scripts/speedometer.gd" id="3_5viuy"]
 
 [node name="Control" type="Control" unique_id=859917774]
 layout_mode = 3
@@ -101,6 +102,21 @@ horizontal_alignment = 2
 layout_mode = 1
 offset_right = 40.0
 offset_bottom = 26.0
+
+[node name="Speedometer" type="Control" parent="." unique_id=36080926]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+script = ExtResource("3_5viuy")
+
+[node name="Needle" type="Line2D" parent="Speedometer" unique_id=522329338]
+points = PackedVector2Array(0, 0, -1, 0)
+default_color = Color(0.9999991, 0.21720865, 0.6790785, 1)
 
 [connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
 [connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]

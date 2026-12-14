@@ -33,6 +33,7 @@ func _process(delta: float) -> void:
 	if real_time > sim_speed_update_interval:
 		var ips = 1000000.0 * fps / sim_time
 		$SpeedLabel.text = "simulation speed: %f innings per second" % ips
+		$Speedometer.update(ips)
 		fps = 0
 		sim_time = 0
 		real_time -= sim_speed_update_interval
@@ -68,3 +69,4 @@ func _on_reset_button_pressed() -> void:
 	for game in games:
 		game.queue_free()
 	games.clear()
+	$Speedometer.reset()
