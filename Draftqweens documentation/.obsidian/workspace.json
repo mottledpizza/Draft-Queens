@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Semiotic Yuri Cosmology/Stat Concepting.md",
+                "file": "Appendix with stat definitions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stat Concepting"
+              "title": "Appendix with stat definitions"
             }
           }
         ],
@@ -70,9 +70,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -216,16 +214,16 @@
   },
   "active": "8ced5c15a30c3a95",
   "lastOpenFiles": [
+    "Draftqueens MAIN DOC.md",
+    "Pitching.md",
+    "Match controller process.md",
+    "Batting.md",
+    "Appendix with stat definitions.md",
     "The Semiotic Yuri Cosmology/Stats Megalist.md",
     "The Semiotic Yuri Cosmology/Stat Concepting.md",
-    "Pitching.md",
     "Untitled",
     "The Semiotic Yuri Cosmology",
     "Untitled.canvas",
-    "Match controller process.md",
-    "Draftqueens MAIN DOC.md",
-    "code structure.md",
-    "Batting.md",
-    "Appendix with stat definitions.md"
+    "code structure.md"
   ]
 }
