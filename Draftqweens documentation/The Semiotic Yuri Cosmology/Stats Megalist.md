@@ -15,7 +15,7 @@
 - SO / K: strike out
 - SF (sacrifice fly): hit that scored a runner from third while the batter was put out
 
-- BA (batting average): H / AB
+- AVG (batting average): H / AB
 - OBP (on base %): (H + BB) / PA
 - SLG (slugging %): (1B + 2B\*2 + 3B\*3 + HR\*4)/# of AB’s
 - wOBA (weighted on base average): weighted formula used to measure a hitter’s overall offensive value with weights that change year to year. Uses BB, HBP, 1B, 2B, 3B, HR, AB, IBB, & SF.
@@ -33,3 +33,16 @@
 - Exit Velocity: how hard a ball is hit
 - Launch Angle: angle of hit
 
+## Plate Discipline
+- Pitches: same as above
+- Zone %:
+- Zone Swing %:
+- Zone Contact %:
+- Chase %:
+- Chase Contact %:
+- Edge %:
+- 1st Pitch Swing %:
+- Swing %:
+- Whiff %:
+- Meatball %:
+- Meatball Swing %:
