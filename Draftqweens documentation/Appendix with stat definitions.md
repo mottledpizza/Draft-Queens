@@ -6,10 +6,10 @@
 *weight*: float - kilograms - the weight of the player, primarily used for calculating running acceleration
 
 *pitch_dominant_hand*: string - can be left, right, or ambidextrous, dictates what hand the ball leaves from
-*pitching arsenal*: Array - full of strings that are the names of different pitches, dictates which pitches the pitcher uses.
-*accuracy*: float - % - modifies the accuracy of the pitch - harms the pitcher of over 100% as of right now.
-*pitching_sauce*: float - % - the amount of spin a pitcher will put on a ball. Percentage on base spin for a pitch
-*pitching_speed*: dictionary - mph - Determined by player stats, is how fast a pitcher will throw a ball
+*pitching_arsenal*: Array - full of strings that are the names of different pitches, dictates which pitches the pitcher uses.
+*accuracy*: float - % - modifies the accuracy of the pitch - currently makes accuracy worse when over 100%.
+*pitching_sauce*: float - % - the amount of spin a pitcher will put on a ball. Percentage of base spin for a pitch
+*pitching_speed*: dictionary - mph - Determined by player stats, is how fast a pitcher will throw each type of pitch
 *perfered_pitches*: dictionary - holds the weights of the pitches, used to determine which pitches will be used more often
 
 *swing_length*: float - feet - the distance the bat travels when swung.
@@ -21,7 +21,7 @@
 
 *sprint_speed*: float - feet per second - top speed at which the player can run
 *steps_per_minute*: float - the amount of steps the player can reach per minute used for acceleration calculation
-*contact_time*: float - seconds - the amount of time that a players foot is on the ground for.
+*contact_time*: float - seconds - the amount of time that a players foot is on the ground for when running.
 
 # Bat Stats
 found in base_bat
@@ -44,7 +44,7 @@ found in Baseball, a global script
 
 # Physics Stats
 found in physics
-*gravity*: float - meters per second squared - the acceleration of the earths gravity
+*gravity*: float - meters per second squared - the acceleration of the earths gravity default is 9.81
 
 
 # Pitches Stats
