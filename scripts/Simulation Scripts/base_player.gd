@@ -6,7 +6,7 @@ var height: float
 var age: int
 #in kg
 var weight: float
-var distance_from_plate: float
+
 
 
 #pitching attributes
@@ -68,6 +68,7 @@ var reaction_speed: int
 var batting_competence: float
 #average angle at which the batter swings the bat
 var tilt: float
+var distance_from_plate: float
 
 #Fielding Stats
 #measured in feet per second. Average is 27
