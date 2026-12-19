@@ -4,6 +4,7 @@ Components of overarching categories
 	- Seasons (Spring / Summer / Fall)
 	- Age (of people)
 	- Present Day / Present Time (ie: what year is it?)
+	- Holidays and astrological events
 - Games
 	- Playoffs
 		- World Series
@@ -17,6 +18,8 @@ Components of overarching categories
 		- Investors, owners, etc
 			- Net worth
 		- City
+			- Population
+				- Demographic
 			- Stadium
 			- Climate
 				- Air density
@@ -25,6 +28,7 @@ Components of overarching categories
 					- Extreme weather
 			- Geography
 				- Sunrise / Sunset - relationship to sun & moon
+			- Ecosystem (critters etc)
 		- Brand
 			- Mascot
 			- Iconography
@@ -35,7 +39,42 @@ Components of overarching categories
 		- West / Central / East
 - 
 
-## Stats affecting a game:
+## Game:
 - Gravity
-- Air density
+- Weather
+	- Temperature
+	-  Air (Atmospheric) Pressure
+	-  Wind (Speed & Direction)
+	-  Humidity
+	-  Precipitation
+	-  Visibility
+	-  Clouds (Type & Cover)
+	-  Sunshine Duration
+- Schedule (start time)
 
+## Player:
+- Biologic characteristics
+	- Height
+	- Weight
+	- Blood type
+	- Handedness
+		- Batting/Throwing
+	- Age
+		- DOB
+	- Number of limbs and digits
+- Psychological characteristics
+	- 
+- Personal life
+	- City of origin
+	- College
+	- Relationships
+		- Lovers
+			- Spouse
+				- Kids
+		- Rivals
+		- Friends
+	- Salary
+- Role on team
+	- Number
+	- Position
+- Alignment with Goddesses

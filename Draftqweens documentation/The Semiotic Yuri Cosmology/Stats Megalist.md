@@ -23,7 +23,6 @@
 
 - SB: stolen bases
 - Caught Stealing
-
 ### Statcast
 - Pitches: # of pitches received
 - Batted Balls: when bat touch ball
@@ -32,8 +31,7 @@
 - Hard Hit %: hit with exit velocity >= 95 mph
 - Exit Velocity: how hard a ball is hit
 - Launch Angle: angle of hit
-
-## Plate Discipline
+### Plate Discipline
 - Pitches: same as above
 - Zone %:
 - Zone Swing %:
@@ -46,3 +44,20 @@
 - Whiff %:
 - Meatball %:
 - Meatball Swing %:
+
+
+# Pitching
+
+
+# Career
+- Team
+	- League
+- Wins / Losses
+- ERA (earned run avg):
+- G (games)
+	- GS (games started):
+	- CG (complete games):
+- SHO (shutouts):
+- HLD (hold):
+- SV (saves):
+	- SVO (save opportunities):
